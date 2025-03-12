@@ -9,4 +9,4 @@ Type a URL into the address bar, and hit enter.
 We dont have a settings menu at the moment :(
 ## How to go to the console
 Click menu and click Open Python Console.
-## Do not open an issue about stuff you do not see in TyBrowse, we might implement it in future updates
+## Do not open an issue about stuff you do not see in TyBrowse, we might implement it in future updates, we know what we have to implement!
