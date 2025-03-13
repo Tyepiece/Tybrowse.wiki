@@ -4,7 +4,7 @@ Wait a long time for a terminal to open and launch TyBrowse (will be fixed soon!
 Do a search, etc!
 
 ## How to open a Web Site
-Type a URL into the address bar, and hit enter.
+search for it
 ## How to go to settings
 We dont have a settings menu at the moment :(
 ## How to go to the console
