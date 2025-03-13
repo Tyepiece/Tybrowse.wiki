@@ -6,5 +6,5 @@ This was all written by M I K U at Tyepiece Technologies
 General Info:
 Who owns TyBrowse?
 Tyepiece (technologies)
-Creators: Wawa Cat and M I K U
+Creators: Spacecat and M I K U
 im putting the rest in readme.md lolll
