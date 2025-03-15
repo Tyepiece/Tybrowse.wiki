@@ -1,11 +1,11 @@
 Download TyBrowse
 Download the .zip file unzip it and then open the Tybrowse(VERSION).exe
 
-ISSUES:
-Windows antivirus doesnt let me open it what do i do?
+## ISSUES:
+### Windows antivirus doesnt let me open it what do i do?
 click more info and then click run anyway
 
-my browser doesnt let me download it!
+### my browser doesnt let me download it!
 left click on the download and then click "mark as safe" or "keep" it should say something like that
 
 ## How to open a Web Site
