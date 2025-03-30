@@ -18,4 +18,4 @@ Click the address bar at the top and enter a URL or Google search.
 Click the settings button at the top right to modify your config
 
 
-## Do not open an issue about stuff you do not see in TyBrowse, we might implement it in future updates, we know what we have to implement!
+## Do not open an issue about stuff you do not see in TyBrowse, we might implement it in future updates, if you are going to give ideas on stuff other browsers dont have, open an issue! if its a core feature (like extensions, etc) we are working on it!
